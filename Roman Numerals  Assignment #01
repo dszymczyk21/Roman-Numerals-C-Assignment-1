@@ -1,0 +1,38 @@
+// C++ Assignment 01
+
+#include <iostream>
+#include <string>
+using namespace std;
+    int ans = 0; // answer
+    int romanNumeral (char r){
+    switch (r) {
+    case 'I': return 1;
+    case 'V': return 5;
+    case 'X': return 10;
+    case 'L': return 50;
+    case 'C': return 100;
+    case 'D': return 500;
+    case 'M': return 1000;
+    }
+    }
+
+int main()
+{
+    char x;
+    cout << "Enter the first Roman Numeral ";
+    cin >> x;
+
+char y;
+    cout << "Enter the second Roman Numeral ";
+    cin >> y;
+    
+    int a = romanNumeral(x); //converting character into integer values
+    int b = romanNumeral (y);
+
+if (a>=b)
+ ans = a+b;
+if (x<y)
+ ans = b-a;
+cout << ans;
+    return 0;
+}
